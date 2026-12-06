@@ -110,13 +110,13 @@ A dedicated video demonstration walks through KinetixRAG's voice-prompted archit
 <img src="./docs/screenshots/command-center-full.png" width="95%" alt="KinetixRAG Command Center — Operational Dashboard"/>
 <p><i>Central operations command center monitoring plant assets, active graph relationships, agent execution states, and system health.</i></p>
 
----
+
 
 ### 2. Predictive Watch — SCADA Telemetry & Anomaly Detection
 <img src="./docs/screenshots/predictive-watch-full.png" width="95%" alt="Predictive Watch — Telemetry Monitoring"/>
 <p><i>High-frequency sensor stream analysis replaying NASA IMS bearing run-to-failure vibration data and triggering ISO-10816 anomaly classifications.</i></p>
 
----
+
 
 ### 3. Wispr Flow Voice-Driven Development Proof
 <img src="./wispr-flow/ss1.png" width="95%" alt="Wispr Flow Voice Prompting in Antigravity IDE"/>
@@ -124,7 +124,7 @@ A dedicated video demonstration walks through KinetixRAG's voice-prompted archit
 
 </div>
 
----
+
 
 ## 💡 What is KinetixRAG? (Executive Overview)
 
